@@ -1,0 +1,81 @@
+/* Условия: оформите отчёт без Flexbox и Grid.
+   Нужны минимум три классовых селектора, цвета, padding, border и margin.
+   Карточки сводки и строки участников должны отличаться от фона страницы. */
+* {
+  box-sizing: border-box; /* Защищает от вылезания за границы из-за внутреннего padding - общее применение*/
+}
+
+body {
+  margin: 0;
+  background: #f5f3ff;
+  color: #1f1b2d;
+  font-family: Arial, sans-serif;
+}
+
+.report {
+  background-color: #ffffff;
+  border: 1px solid #a9f16e;
+  padding: 25px;
+  margin: 0 auto;
+  /* Ограничиваем максимальную ширину карточки на большом экране */
+  max-width: 600px;
+  width: 100%; 
+}
+
+.summary {
+  margin-bottom: 20px;
+}
+
+.summary-card {
+  background-color: #f5f3ff; /* Отличается от белого фона .report */
+  border: 1px solid #007bff;
+  padding: 12px 15px;
+  margin: 0 0 10px 0;
+}
+
+#filter-form {
+  border: 2px solid #c4b5fd;
+  margin-top: 30px;
+  padding: 15px;
+}
+
+#filter-form button {
+  display: block; /* Переносим кнопку на новую строку */
+  margin: 20px auto 0 auto;
+  padding: 8px 10px;
+  background-color: #007bff;
+  color: #ffffff;
+  border: none;
+  cursor: pointer;
+  max-width: 100%; /* Кнопка не станет шире самой формы */
+  width: auto; /* Ширина подстраивается под текст, но не более 100% */
+  white-space: normal; /* Разрешает тексту кнопки переноситься на новую строку */
+  word-wrap: break-word; /* Защищает от вылезания длинных слов */
+}
+
+/* Затемнение при наведении мыши */
+#filter-form button:hover {
+  background-color: #0056b3;
+}
+
+/* Эффект вдавливания при клике */
+#filter-form button:active {
+  transform: translateY(1px);
+}
+
+#result-list {
+  list-style: none;
+  padding: 0;
+  margin: 15px 0 0 0;
+}
+
+#result-list li {
+  background-color: #f5f3ff;
+  border: 1px solid #007bff;
+  padding: 10px 15px;
+  margin-bottom: 8px;
+}
+
+.result-name {
+  font-weight: bold;
+}
