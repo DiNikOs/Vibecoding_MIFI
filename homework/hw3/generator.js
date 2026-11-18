@@ -118,13 +118,11 @@ function createReportHtml(report) {
  */
 function printSummary(report) {
   // Пять строк контрольной сводки
-  console.log(`
-    Участников: ${report.participantCount}
-    Средний результат: ${report.averagePercentage}%
-    Лучший результат: ${report.best.name} — ${report.best.score} из ${report.questionCount} (${report.best.percentage}%)
-    Порог пройден: ${report.passedCount} из ${report.participantCount}
-    Отчёт: ${outputFileName}
-    `)
+  console.log(`Участников: ${report.participantCount}
+Средний результат: ${report.averagePercentage}%
+Лучший результат: ${report.best.name} — ${report.best.score} из ${report.questionCount} (${report.best.percentage}%)
+Порог пройден: ${report.passedCount} из ${report.participantCount}
+Отчёт: ${outputFileName}`)
 }
 
 // Готовая защитная механика. Вызовите её до чтения входного файла.
