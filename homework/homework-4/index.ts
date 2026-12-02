@@ -11,7 +11,7 @@ interface Order {
 function calculateOrder(order: Order): string {
   const deliveryPrice = order.delivery === "pickup" ? 0 : 300;
   const urgencyPrice = order.urgency ? 500 : 0;
-  const result = order.price + deliveryPrice + urgencyPrice;
+  const result = order.price * order.count + deliveryPrice + urgencyPrice;
 
   return `подытог: ${order.price} | доставка: ${deliveryPrice} | срочность: ${urgencyPrice} | итого: ${result}`;
 }
@@ -33,7 +33,7 @@ function validateOrder(order: Order): string | null {
   }
   // Number.isFinite() отсеет NaN, Infinity, -Infinity и не-числа
   if (!Number.isFinite(orderPrice) || orderPrice < 0) {
-    errors.push("цена должна быть конечным неотрицательным числом");
+    errors.push("цена должна быть неотрицательным конечным числом");
   }
   // Проверка корректности названия
   if (typeof orderTitle !== "string" || orderTitle.trim() === "") {
