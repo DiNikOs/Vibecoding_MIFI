@@ -3,3 +3,7 @@ lessons/
 node_modules/
 
 index.js
+
+# Сгенерированные файлы TypeScript и source maps
+*.d.ts
+*.map
