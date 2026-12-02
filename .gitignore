@@ -1,1 +1,5 @@
 lessons/
+
+node_modules/
+
+index.js
