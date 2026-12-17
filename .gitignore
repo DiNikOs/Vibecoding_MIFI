@@ -1,6 +1,7 @@
 lessons/
 
 node_modules/
+dist/
 
 index.js
 
