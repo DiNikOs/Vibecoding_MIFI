@@ -4,7 +4,7 @@ export type RequestStatus = "loading" | "ready" | "error";
 
 interface RequestStateProps {
   status: RequestStatus;
-  children: ReactNode;
+  children?: ReactNode;
 }
 
 export function RequestState({ status, children }: RequestStateProps) {

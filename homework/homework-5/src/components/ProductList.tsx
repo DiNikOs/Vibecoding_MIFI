@@ -3,11 +3,15 @@ import { ProductCard } from './ProductCard';
 
 interface ProductListProps {
   products: Product[];
+  favoriteIds: number[];
+  onToggleFavorite: (id: number) => void;
   emptyMessage?: string;
 }
 
 export function ProductList({
-  products,  
+  products,
+  favoriteIds,
+  onToggleFavorite,
   emptyMessage = 'Ничего не найдено',
 }: ProductListProps) {
   if (products.length === 0) {
@@ -23,7 +27,9 @@ export function ProductList({
       {products.map((product) => (
         <ProductCard
           key={product.id}
-          product={product}     
+          product={product}
+          isFavorite={favoriteIds.includes(product.id)}
+          onToggleFavorite={onToggleFavorite}
         />
       ))}
     </div>
