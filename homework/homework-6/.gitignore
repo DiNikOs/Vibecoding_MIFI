@@ -1,0 +1,9 @@
+node_modules
+dist
+*.log
+*.tsbuildinfo
+
+index.js
+# Сгенерированные файлы TypeScript и source maps
+*.d.ts
+*.map
